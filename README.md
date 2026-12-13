@@ -1,5 +1,5 @@
 # Hi, I'm Hector Puch 👋
-## Cybersecurity Analyst | Blue Team
+## Cybersecurity Consultant
 <br>
 
 🌱 Currently working as a Cybersecurity Analyst.  
