@@ -2,7 +2,7 @@
 ## Cybersecurity Consultant
 <br>
 
-🌱 Currently working as a Cybersecurity Analyst.  
+🌱 Currently working as a Cybersecurity Consultant.  
 
 💬 Feel free to reach out with any questions—I’d love to chat about tech, security, or anything you're curious about!  
 
